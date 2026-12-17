@@ -1,6 +1,6 @@
 # Machine Learning-Based Fraudulent Financial Transaction Detection Using PaySim
 
-**Module:** UFCED1-12-M — Machine Learning and Predictive Analytics (TSI / UWE)  
+**Module:** — Machine Learning and Predictive Analytics (TSI / UWE)  
 **Problem Type:** Supervised Binary Classification (`isFraud`: 0 = Legitimate, 1 = Fraudulent)  
 **Environment:** Google Colab (Python 3)
 
